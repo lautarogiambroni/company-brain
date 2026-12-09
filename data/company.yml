@@ -1,0 +1,13 @@
+# Example data: Larchway is a fictional company. Run the brain-setup skill (or npm run reset) to start your own.
+meta:
+  title: Company
+  description: Who the company is, in a few fields.
+company:
+  name: Larchway
+  tagline: Rotas that run themselves, for independent clinics.
+  one_liner: Larchway helps independent physiotherapy clinics plan practitioner rotas, fill open shifts and keep bookings in sync, without spreadsheets.
+  stage: Seed
+  team_size: 14
+  founded: 2024
+  updated: 2026-11-20
+  source: Maya Okafor, all-hands 2026-11-20

@@ -1,0 +1,33 @@
+meta:
+  title: Glossary
+  description: The words we use, what they mean, and the words we never use. The check enforces the never list.
+terms:
+  - term: clinic
+    meaning: A paying customer. One location, or a group of locations under one owner (a group clinic).
+  - term: clinic manager
+    meaning: The person who plans the rota. Often the owner. Free on every plan (D-01).
+  - term: practitioner
+    meaning: A physiotherapist who works shifts at a clinic, employed or freelance. Each one is a seat.
+  - term: rota
+    meaning: One clinic's plan of shifts for one week, Monday to Sunday (D-03).
+  - term: shift
+    meaning: A block of time one practitioner works at one location.
+  - term: gap
+    meaning: A shift with no practitioner. Gap alerts announce it (R-02).
+  - term: seat
+    meaning: One practitioner on a paid plan. What we charge for (D-01).
+  - term: publish
+    meaning: Send a rota to every practitioner on it. A rota is a draft until it is published.
+never:
+  - never: employee
+    write: practitioner
+    why: Many practitioners are freelance.
+  - never: roster
+    write: rota
+  - never: MVP
+    write: v1, or the name of the release
+  - never: end user
+    write: clinic manager or practitioner
+    why: Say who. They want different things.
+  - never: ASAP
+    write: a date

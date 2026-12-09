@@ -1,0 +1,103 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "questions",
+  "description": "Open questions, and the ones already answered.",
+  "type": "object",
+  "required": [
+    "meta",
+    "questions"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "meta": {
+      "type": "object",
+      "required": [
+        "title",
+        "description"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "questions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "owner",
+          "raised_on",
+          "status",
+          "source"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^Q-\\d{2,}$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "context": {
+            "type": "string",
+            "minLength": 1
+          },
+          "owner": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "raised_on": {
+            "type": "string",
+            "format": "date"
+          },
+          "status": {
+            "enum": [
+              "open",
+              "answered",
+              "dropped"
+            ]
+          },
+          "answer": {
+            "type": "string",
+            "minLength": 1
+          },
+          "answered_by": {
+            "type": "string",
+            "pattern": "^D-\\d{2,}$"
+          },
+          "answered_on": {
+            "type": "string",
+            "format": "date"
+          },
+          "room": {
+            "type": "string",
+            "pattern": "^pages/decisions/[a-z0-9-]+\\.md$"
+          },
+          "blocks": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^(R-\\d{2,}|OKR-\\d+|KR-\\d+\\.\\d+)$"
+            }
+          },
+          "source": {
+            "type": "string",
+            "minLength": 3,
+            "description": "Where this comes from: a meeting file, a document, or a person and a date."
+          }
+        }
+      }
+    }
+  }
+}

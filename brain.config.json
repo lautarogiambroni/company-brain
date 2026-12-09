@@ -1,0 +1,16 @@
+{
+  "$comment": "Settings for the checks and the page. Change them to fit your team. example: true shows the 'fictional company' banner on the page; npm run reset turns it off.",
+  "example": true,
+  "nowMaxAgeDays": 14,
+  "openQuestionMaxAgeDays": 30,
+  "limits": {
+    "titleWords": 10,
+    "summaryWords": 30,
+    "pageLines": 120,
+    "nowLines": 80
+  },
+  "style": {
+    "noEmDashes": true
+  },
+  "generated": ["index.md", "site/"]
+}

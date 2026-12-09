@@ -1,0 +1,25 @@
+meta:
+  title: Links
+  description: Where the work happens. Example links point to example.com.
+links:
+  - id: app
+    title: Larchway app
+    url: https://example.com/larchway/app
+    kind: site
+  - id: issues
+    title: Issue tracker
+    url: https://example.com/larchway/issues
+    kind: tool
+  - id: design
+    title: Design files
+    url: https://example.com/larchway/design
+    kind: tool
+  - id: meeting-notes
+    title: Meeting notes folder
+    url: https://example.com/larchway/notes
+    kind: doc
+    note: Raw notes and transcripts. The brain keeps what they changed.
+  - id: product-channel
+    title: Product channel
+    url: https://example.com/larchway/chat/product
+    kind: channel

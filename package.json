@@ -1,0 +1,26 @@
+{
+  "name": "company-brain",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A company brain your team and your AI agents can both read: decisions, open questions, goals and roadmap in plain files, kept honest by checks.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "check": "node tools/check.mjs",
+    "check:strict": "node tools/check.mjs --strict",
+    "test": "node --test tools/check.test.mjs",
+    "index": "node tools/index.mjs",
+    "build": "node tools/check.mjs && node tools/build.mjs",
+    "health": "node tools/health.mjs",
+    "reset": "node tools/reset.mjs",
+    "prepare": "git config core.hooksPath .githooks || true"
+  },
+  "dependencies": {
+    "ajv": "^8.17.1",
+    "marked": "^14.1.4",
+    "yaml": "^2.6.1"
+  }
+}

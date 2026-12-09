@@ -1,0 +1,57 @@
+meta:
+  title: People
+  description: People and teams, and what each person owns. No contact details.
+teams:
+  - id: leadership
+    name: Leadership
+    lead: maya-okafor
+  - id: product
+    name: Product and design
+    lead: tomas-varga
+  - id: engineering
+    name: Engineering
+    lead: priya-raman
+  - id: customer
+    name: Customer
+    lead: jonas-weber
+people:
+  - id: maya-okafor
+    name: Maya Okafor
+    role: CEO and co-founder
+    team: leadership
+    owns: [strategy, pricing, fundraising]
+  - id: priya-raman
+    name: Priya Raman
+    role: CTO and co-founder
+    team: engineering
+    owns: [architecture, integrations, security]
+  - id: tomas-varga
+    name: Tomás Varga
+    role: Head of Product
+    team: product
+    owns: [roadmap, OKRs, discovery]
+  - id: lea-brandt
+    name: Lea Brandt
+    role: Product Designer
+    team: product
+    owns: [onboarding, design system, help articles]
+  - id: sam-oduya
+    name: Sam Oduya
+    role: Software Engineer
+    team: engineering
+    owns: [scheduling engine, notifications]
+  - id: ines-carvalho
+    name: Inês Carvalho
+    role: Software Engineer
+    team: engineering
+    owns: [billing, booking sync]
+  - id: jonas-weber
+    name: Jonas Weber
+    role: Head of Customer
+    team: customer
+    owns: [onboarding calls, support, renewals]
+  - id: noor-haddad
+    name: Noor Haddad
+    role: Account Executive
+    team: customer
+    owns: [sales pipeline, group clinics]

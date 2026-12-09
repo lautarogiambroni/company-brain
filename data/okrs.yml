@@ -1,0 +1,58 @@
+meta:
+  title: Goals
+  description: Objectives and key results for the quarter. Progress is computed from start, current and target.
+objectives:
+  - id: OKR-1
+    title: Clinics run their whole week in Larchway
+    period: 2026-Q4
+    owner: tomas-varga
+    why: A clinic that plans every shift in Larchway renews; one that keeps a spreadsheet on the side churns.
+    source: Tomás Varga, quarterly planning 2026-10-01
+    key_results:
+      - id: KR-1.1
+        title: Paying clinics
+        start: 22
+        target: 40
+        current: 31
+        unit: clinics
+        updated: 2026-12-01
+        source: meetings/2026-12-01-product-sync.md
+      - id: KR-1.2
+        title: Practitioners who open their rota every week
+        start: 48
+        target: 70
+        current: 61
+        unit: "%"
+        updated: 2026-11-24
+        source: meetings/2026-11-24-product-sync.md
+      - id: KR-1.3
+        title: Days from signup to first published rota
+        start: 6
+        target: 1
+        current: 3
+        unit: days
+        updated: 2026-12-01
+        source: meetings/2026-12-01-product-sync.md
+  - id: OKR-2
+    title: Larchway pays for its own growth
+    period: 2026-Q4
+    owner: maya-okafor
+    why: Next round on our terms, not because we ran out of runway.
+    source: Maya Okafor, quarterly planning 2026-10-01
+    key_results:
+      - id: KR-2.1
+        title: Monthly recurring revenue
+        start: 9800
+        target: 18000
+        current: 14200
+        unit: EUR
+        updated: 2026-12-01
+        source: Maya Okafor, finance update 2026-12-01
+      - id: KR-2.2
+        title: Clinics on annual plans
+        start: 3
+        target: 12
+        current: 5
+        unit: clinics
+        updated: 2026-12-01
+        source: Maya Okafor, finance update 2026-12-01

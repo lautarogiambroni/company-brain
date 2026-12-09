@@ -1,0 +1,31 @@
+meta:
+  title: Asks
+  description: What one team needs from another, with an owner and a date.
+asks:
+  - id: A-01
+    title: Five clinics to test the guided first rota
+    from: product
+    to: customer
+    owner: jonas-weber
+    status: open
+    raised_on: 2026-12-01
+    due: 2026-12-12
+    source: meetings/2026-12-01-product-sync.md
+  - id: A-02
+    title: Sign the SMS provider contract
+    from: engineering
+    to: leadership
+    owner: maya-okafor
+    status: done
+    raised_on: 2026-11-10
+    done_on: 2026-11-20
+    source: Maya Okafor, all-hands 2026-11-20
+  - id: A-03
+    title: A help article on publishing a first rota
+    from: customer
+    to: product
+    owner: lea-brandt
+    status: open
+    raised_on: 2026-12-01
+    due: 2026-12-15
+    source: meetings/2026-12-01-product-sync.md

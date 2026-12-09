@@ -1,0 +1,53 @@
+meta:
+  title: Questions
+  description: What we do not know yet, who is finding out, and what it blocks. Answered questions stay, with their answer.
+questions:
+  - id: Q-01
+    title: Do group clinics share practitioners across sites?
+    owner: jonas-weber
+    raised_on: 2026-10-20
+    status: answered
+    answer: Yes. Six of the nine group clinics we asked move practitioners between sites every week, so R-04 needs shared practitioners.
+    answered_on: 2026-11-10
+    source: Jonas Weber, group clinic interviews 2026-11-10
+  - id: Q-02
+    title: What discount do annual plans get?
+    owner: maya-okafor
+    raised_on: 2026-11-03
+    status: answered
+    answer: Two months free.
+    answered_by: D-06
+    answered_on: 2026-11-24
+    source: meetings/2026-11-24-product-sync.md
+  - id: Q-03
+    title: Which booking system do we sync with first?
+    context: D-07 says the one most clinics use. The sales notes say one system, the support inbox says another. Both counts are in the 2026-11-24 meeting.
+    owner: priya-raman
+    raised_on: 2026-11-24
+    status: open
+    blocks: [R-03]
+    source: meetings/2026-11-24-product-sync.md
+  - id: Q-04
+    title: Should SMS alerts be charged on top of seats?
+    context: SMS costs grow with practitioners and open shifts. The seat price in D-01 does not include them.
+    owner: maya-okafor
+    raised_on: 2026-12-01
+    status: open
+    room: pages/decisions/sms-costs.md
+    blocks: [R-02]
+    source: meetings/2026-12-01-product-sync.md
+  - id: Q-05
+    title: Do clinics have enough booking history to suggest staffing?
+    context: R-08 needs at least a few months of bookings per clinic. We do not know how many clinics have that.
+    owner: priya-raman
+    raised_on: 2026-11-10
+    status: open
+    blocks: [R-08]
+    source: Tomás Varga, roadmap review 2026-11-10
+  - id: Q-06
+    title: Who helps a clinic that gets stuck during onboarding?
+    context: With D-08 there is no setup call. Support or product could own the rescue.
+    owner: jonas-weber
+    raised_on: 2026-12-01
+    status: open
+    source: meetings/2026-12-01-product-sync.md

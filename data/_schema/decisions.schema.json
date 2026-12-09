@@ -1,0 +1,104 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "decisions",
+  "description": "Decisions. A decision has a named person who made it.",
+  "type": "object",
+  "required": [
+    "meta",
+    "decisions"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "meta": {
+      "type": "object",
+      "required": [
+        "title",
+        "description"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "decisions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "decision",
+          "decided_by",
+          "date",
+          "status",
+          "source"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^D-\\d{2,}$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "decision": {
+            "type": "string",
+            "minLength": 1
+          },
+          "why": {
+            "type": "string",
+            "minLength": 1
+          },
+          "decided_by": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+            },
+            "minItems": 1
+          },
+          "date": {
+            "type": "string",
+            "format": "date"
+          },
+          "status": {
+            "enum": [
+              "active",
+              "superseded",
+              "reversed"
+            ]
+          },
+          "superseded_by": {
+            "type": "string",
+            "pattern": "^D-\\d{2,}$"
+          },
+          "built": {
+            "enum": [
+              "yes",
+              "no",
+              "n/a"
+            ]
+          },
+          "answers": {
+            "type": "string",
+            "pattern": "^Q-\\d{2,}$"
+          },
+          "source": {
+            "type": "string",
+            "minLength": 3,
+            "description": "Where this comes from: a meeting file, a document, or a person and a date."
+          }
+        }
+      }
+    }
+  }
+}

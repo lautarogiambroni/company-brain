@@ -1,0 +1,78 @@
+meta:
+  title: Decisions
+  description: What we decided, why, who decided it and when. Newest last; IDs never change.
+decisions:
+  - id: D-01
+    title: Price per practitioner seat
+    decision: Larchway costs EUR 12 a month per practitioner seat. Clinic managers are free.
+    why: It grows with the clinic and matches how owners already think about staff costs.
+    decided_by: [maya-okafor]
+    date: 2026-10-06
+    status: active
+    built: "yes"
+    source: Maya Okafor, pricing review 2026-10-06
+  - id: D-02
+    title: Practitioners never need a password
+    decision: Practitioners sign in with a magic link sent by SMS or email.
+    why: Most practitioners open Larchway on their phone between patients.
+    decided_by: [priya-raman, tomas-varga]
+    date: 2026-10-14
+    status: active
+    built: "yes"
+    source: Priya Raman, architecture review 2026-10-14
+  - id: D-03
+    title: Rotas run Monday to Sunday
+    decision: A rota covers one week, Monday to Sunday, and is published as a whole.
+    why: Every clinic we interviewed plans by the week.
+    decided_by: [tomas-varga]
+    date: 2026-10-20
+    status: active
+    built: "yes"
+    source: Tomás Varga, discovery summary 2026-10-20
+  - id: D-04
+    title: Onboarding includes a 30-minute call
+    decision: Every new clinic gets a 30-minute setup call before its first rota.
+    why: Early clinics got stuck importing practitioners.
+    decided_by: [jonas-weber]
+    date: 2026-10-28
+    status: superseded
+    superseded_by: D-08
+    built: "n/a"
+    source: Jonas Weber, customer sync 2026-10-28
+  - id: D-05
+    title: Gap alerts go by SMS first
+    decision: Open shifts are announced by SMS. Push notifications come later.
+    why: Not every practitioner installs the app, and SMS reaches all of them.
+    decided_by: [tomas-varga]
+    date: 2026-11-03
+    status: active
+    built: "no"
+    source: Tomás Varga, product sync 2026-11-03
+  - id: D-06
+    title: Annual plans get two months free
+    decision: An annual plan costs ten times the monthly seat price, paid by invoice.
+    why: Two months free is what clinics told us would move them; more eats the margin.
+    decided_by: [maya-okafor]
+    date: 2026-11-24
+    status: active
+    built: "no"
+    answers: Q-02
+    source: meetings/2026-11-24-product-sync.md
+  - id: D-07
+    title: Booking sync starts with one system
+    decision: Two-way booking sync launches with one booking system, the one most of our clinics use. Others wait.
+    why: One solid integration beats three fragile ones.
+    decided_by: [priya-raman, tomas-varga]
+    date: 2026-11-24
+    status: active
+    built: "no"
+    source: meetings/2026-11-24-product-sync.md
+  - id: D-08
+    title: First rota happens in one sitting
+    decision: Onboarding is done when a manager publishes a first rota in one sitting, with no call.
+    why: Setup calls do not scale and they delay the first rota by days.
+    decided_by: [tomas-varga, jonas-weber]
+    date: 2026-12-01
+    status: active
+    built: "no"
+    source: meetings/2026-12-01-product-sync.md
